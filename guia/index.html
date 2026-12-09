@@ -32,10 +32,12 @@ h1{font-family:var(--disp);font-weight:500;font-size:31px;line-height:1.1;letter
 .px{font-family:var(--px);font-weight:900;color:var(--brand);letter-spacing:.02em}
 .lead{font-size:13px;line-height:1.55;color:var(--navy);max-width:640px}
 .box{background:var(--white);border:1.5px solid var(--navy);border-radius:6px;box-shadow:4px 4px 0 var(--navy);padding:16px 18px;margin-top:18px}
+.box.br{border-color:var(--brand);box-shadow:4px 4px 0 var(--brand)}
 .tag{display:inline-block;background:var(--navy);color:var(--white);font-family:var(--disp);font-size:9px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;padding:4px 9px 3px;border-radius:2px}
 .tag.brand{background:var(--brand)}
 .box p+p{margin-top:8px}
 .muted{color:var(--muted)}
+.small{font-size:10.5px;line-height:1.45}
 
 /* capa */
 #p1{padding:0}
@@ -47,15 +49,29 @@ h1{font-family:var(--disp);font-weight:500;font-size:31px;line-height:1.1;letter
 #p1 .kick{position:absolute;left:58px;top:420px;color:var(--blue)}
 #p1 h1{position:absolute;left:54px;top:440px;font-size:60px;line-height:1.02;letter-spacing:-.025em}
 #p1 h1 .px{font-size:64px}
-#p1 .sub{position:absolute;left:58px;top:690px;width:430px;font-size:14px;line-height:1.5}
+#p1 .sub{position:absolute;left:58px;top:690px;width:450px;font-size:14px;line-height:1.5}
+#p1 .ed{position:absolute;left:58px;top:772px;font-family:var(--disp);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
 #p1 .band{position:absolute;left:0;right:0;bottom:0;height:300px;background:url(assets/img/patria-abstrato-azul.jpg) center 40%/cover}
 #p1 .band:before{content:"";position:absolute;inset:0;background:linear-gradient(var(--paper),rgba(247,247,251,0) 45%)}
 
 /* definições */
-.defs{margin-top:14px;border-top:1px solid var(--line)}
-.defs div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.defs{margin-top:12px;border-top:1px solid var(--line)}
+.defs div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:7px 0;border-bottom:1px solid var(--line)}
 .defs dt,.defs .k{font-family:var(--disp);font-weight:500;font-size:13px}
-h2{font-family:var(--disp);font-weight:500;font-size:22px;margin-top:30px}
+h2{font-family:var(--disp);font-weight:500;font-size:22px;margin-top:26px}
+
+/* antes e agora */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.ba .box{margin-top:0;padding:13px 15px}
+.ba p{margin-top:8px;font-size:11.5px;line-height:1.48}
+
+/* mudanças */
+.chg{margin-top:10px;border-top:1px solid var(--navy)}
+.chg div{display:grid;grid-template-columns:22px 150px 1fr 58px;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:11.5px;line-height:1.4;align-items:baseline}
+.chg .n{font-family:var(--px);font-weight:900;color:var(--brand);font-size:15px}
+.chg b{font-family:var(--disp);font-weight:500}
+.chg.l3 div{grid-template-columns:22px 120px 1fr}
+.chg i{font-style:normal;color:var(--blue);font-family:var(--disp);font-size:10px;letter-spacing:.06em;text-align:right}
 
 /* mapa */
 .lv{display:grid;grid-template-columns:120px repeat(3,1fr);margin-top:14px}
@@ -63,7 +79,8 @@ h2{font-family:var(--disp);font-weight:500;font-size:22px;margin-top:30px}
 .map{border:1.5px solid var(--navy);border-radius:0;background:var(--white)}
 .map .r{display:grid;grid-template-columns:120px repeat(3,1fr);border-top:1px solid var(--navy)}
 .map .r:first-child{border-top:0}
-.map .r>div{padding:10px 10px 9px;border-left:1px solid var(--navy);font-size:11px;line-height:1.38}
+.map .r.base{background:var(--lav);border-bottom:1px solid var(--navy)}
+.map .r>div{padding:8px 10px 7px;border-left:1px solid var(--navy);font-size:10.8px;line-height:1.36}
 .map .r>div:first-child{border-left:0}
 .map .part .px{font-size:22px;line-height:1;display:block}
 .map .part span{font-family:var(--disp);font-weight:500;font-size:12.5px;display:block;margin-top:5px}
@@ -78,6 +95,7 @@ h2{font-family:var(--disp);font-weight:500;font-size:22px;margin-top:30px}
 .lvl .n{font-family:var(--disp);font-weight:500;font-size:19px;line-height:1.1}
 .lvl h3{font-family:var(--disp);font-weight:500;font-size:14px;margin-bottom:4px}
 .lvl p{font-size:12px;line-height:1.52}
+.lvl p+p{margin-top:6px}
 .lvl ul{margin:6px 0 0 16px}
 .lvl li{font-size:12px;line-height:1.5;margin-top:3px}
 .lvl .note{margin-top:7px;font-size:10.5px;color:var(--muted)}
@@ -91,24 +109,39 @@ h2{font-family:var(--disp);font-weight:500;font-size:22px;margin-top:30px}
 .pr .where{font-family:var(--disp);font-size:9px;letter-spacing:.28em;font-weight:500;color:var(--muted)}
 .pr .where.cmd{color:var(--brand)}
 .pr pre{font-family:var(--mono);font-size:11.2px;line-height:1.62;white-space:pre-wrap;color:var(--navy)}
+.pr pre.c{color:var(--brand)}
+.pr pre+pre{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.pr .then{font-size:10.5px;color:var(--muted);margin:10px 0 6px}
 .pr .tip{margin-top:10px;padding-top:9px;border-top:1px dashed var(--line);font-size:10.5px;color:var(--muted);line-height:1.45}
 
-/* sigilo */
+/* caixas em três colunas */
 .sg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
 .sg .box{margin-top:0;padding:14px 15px}
 .sg h3{font-family:var(--disp);font-weight:500;font-size:14px;margin:10px 0 6px;line-height:1.25}
 .sg ul{list-style:none}
 .sg li{font-size:11.5px;line-height:1.45;padding:6px 0;border-top:1px solid var(--lav)}
+.sg p{font-size:11.3px;line-height:1.45;margin-top:4px}
+
+/* teste da reversibilidade */
+.rv{margin-top:10px;border:1.5px solid var(--navy);background:var(--white)}
+.rv div{display:grid;grid-template-columns:1.7fr 1.2fr .8fr;border-top:1px solid var(--line);font-size:11px;line-height:1.35}
+.rv div:first-child{border-top:0;font-family:var(--disp);font-size:8.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.rv span{padding:6px 10px}
+.rv .ok{color:var(--l1);font-weight:500} .rv .no{color:var(--l3);font-weight:500}
+.q{font-family:var(--disp);font-weight:500;font-size:15px;margin-top:8px}
 
 /* tabela onde mora */
 .tb{margin-top:10px;border-top:1px solid var(--line)}
 .tb div{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:6px 0;border-bottom:1px solid var(--line);font-size:11.5px}
 .tb div span:last-child{color:var(--blue)}
+.tb.tools div{grid-template-columns:118px 1fr}
+.tb.tools div span:first-child{font-family:var(--disp);font-weight:500;color:var(--navy)}
+.tb.tools div span:last-child{color:var(--navy)}
 
 /* passos */
-.tree{background:var(--navy);color:var(--white);border-radius:6px;box-shadow:4px 4px 0 var(--brand);padding:18px 20px;font-family:var(--mono);font-size:11px;line-height:1.62;white-space:pre;margin-top:16px}
+.tree{background:var(--navy);color:var(--white);border-radius:6px;box-shadow:4px 4px 0 var(--brand);padding:16px 20px;font-family:var(--mono);font-size:10.6px;line-height:1.56;white-space:pre;margin-top:14px}
 .tree .c{color:rgba(255,255,255,.5)} .tree .y{color:var(--sky)} .tree .o{color:#f2b35a}
-.legend{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.legend{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
 .legend .box{margin-top:0;padding:13px 14px}
 .legend p{margin-top:9px;font-size:11.5px;line-height:1.45}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
@@ -117,22 +150,31 @@ h2{font-family:var(--disp);font-weight:500;font-size:22px;margin-top:30px}
 .steps h3{font-family:var(--disp);font-weight:500;font-size:14px;margin:7px 0 3px}
 .steps code{color:var(--brand);font-size:10.5px}
 .steps p{font-size:11px;line-height:1.45;margin-top:5px}
-.term{background:var(--navy);color:var(--white);border-radius:6px;padding:16px 20px;font-family:var(--mono);font-size:13px;line-height:1.9;margin-top:14px;box-shadow:4px 4px 0 var(--brand)}
+.term{background:var(--navy);color:var(--white);border-radius:6px;padding:14px 20px;font-family:var(--mono);font-size:12.5px;line-height:1.8;margin-top:14px;box-shadow:4px 4px 0 var(--brand)}
 .term .p{color:var(--sky)}
 .cmds{margin-top:10px;border-top:1px solid var(--line)}
-.cmds div{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:7px 0;border-bottom:1px solid var(--line);font-size:12px}
+.cmds div{display:grid;grid-template-columns:170px 1fr;gap:14px;padding:6px 0;border-bottom:1px solid var(--line);font-size:11.8px}
 .cmds code{color:var(--blue)}
 
 /* checklist */
-.ck{display:grid;grid-template-columns:50px 1fr;background:var(--white);border:1.5px solid var(--navy);border-radius:5px;padding:12px 16px;margin-top:11px}
-.ck .px{font-size:30px;line-height:1}
-.ck .t{font-family:var(--disp);font-weight:500;font-size:12.5px;margin-bottom:3px}
-.ck .i{display:grid;grid-template-columns:26px 1fr 14px;align-items:center;font-size:11.3px;padding:3px 0}
+.ck{display:grid;grid-template-columns:50px 1fr;background:var(--white);border:1.5px solid var(--navy);border-radius:5px;padding:9px 16px;margin-top:8px}
+.ck .px{font-size:28px;line-height:1}
+.ck .t{font-family:var(--disp);font-weight:500;font-size:12.5px;margin-bottom:1px}
+.ck .i{display:grid;grid-template-columns:26px 1fr 14px;align-items:center;font-size:11px;padding:2px 0}
 .ck .i span:first-child{font-family:var(--disp);color:var(--muted);font-size:10px}
 .ck .i i{width:11px;height:11px;border:1.2px solid var(--navy);border-radius:1px}
 
+/* fontes */
+.src{margin-top:12px;border-top:1px solid var(--navy)}
+.src div{display:grid;grid-template-columns:1fr 1.05fr;gap:14px;padding:6px 0;border-bottom:1px solid var(--line);font-size:10.8px;line-height:1.4}
+.src div span:last-child{font-family:var(--mono);font-size:9.3px;color:var(--blue);word-break:break-all}
+.cc{display:grid;grid-template-columns:repeat(2,1fr);column-gap:24px;margin-top:10px;border-top:1px solid var(--line)}
+.cc div{display:grid;grid-template-columns:132px 1fr;gap:10px;padding:5px 0;border-bottom:1px solid var(--line);font-size:10.8px}
+.cc code{color:var(--blue)}
+
 /* respiro: o conteúdo das páginas internas cresce 12% para ocupar a folha */
 .page:not(#p1)>*:not(.foot){zoom:1.12}
+.page.fit:not(#p1)>*:not(.foot){zoom:1.04}
 @page{size:A4;margin:0}
 @media print{
   html{background:none}
@@ -149,66 +191,109 @@ h2{font-family:var(--disp);font-weight:500;font-size:22px;margin-top:30px}
   <div class="mark"></div>
   <p class="kick">Um guia Patria × Poli AI</p>
   <h1>O seu<br><span class="px">Operating</span><br><span class="px">System</span></h1>
-  <p class="sub">Doze níveis em Contexto, Memória, Skills e Rotinas, com um prompt para colar no Claude Code em cada um.</p>
+  <p class="sub">Quinze níveis em Contexto, Memória, Skills, Ferramentas e Rotinas, com um prompt para colar no Claude Code em cada um.</p>
+  <p class="ed">Edição de dezembro de 2026</p>
   <div class="band"></div>
 </section>
 
 <!-- 2 · LEIA-ME -->
-<section class="page" id="p2">
+<section class="page fit" id="p2">
   <p class="kick">Comece aqui</p>
-  <div class="box" style="border-color:var(--brand);box-shadow:4px 4px 0 var(--brand)">
+  <div class="box br">
     <span class="tag brand">Leia-me</span>
-    <p style="margin-top:12px"><b>O que é.</b> O guia que acompanha o repositório do seu operating system no Claude Code. Um operating system é uma pasta com instruções, memória, procedimentos e travas que o Claude lê sozinho. Você explica uma vez quem é e como trabalha, e cada nova sessão começa sabendo disso.</p>
-    <p><b>Como usar.</b> O jeito mais rápido: clone o repositório, abra o Claude Code e digite <code>/onboarding</code>. Ele faz as perguntas e monta o básico em cerca de 20 minutos. Depois, volte a este guia para subir de nível. Cada parte tem uma página explicando os três níveis e outra com os prompts. A página 3 mostra o mapa, a 5 mostra as pastas e a 15 tem o checklist.</p>
-    <p><b>Antes de tudo.</b> Leia a página 4: dois cuidados de privacidade que levam um minuto.</p>
+    <p style="margin-top:12px"><b>O que é.</b> O guia que acompanha o repositório do seu operating system no Claude Code. Um operating system é uma pasta com instruções, memória, procedimentos, ferramentas e travas que o Claude lê sozinho. Você explica uma vez quem é e como trabalha, e cada nova sessão começa sabendo disso.</p>
+    <p><b>Como usar.</b> Clone o repositório, abra o Claude Code e digite <code>/onboarding</code>: em cerca de 20 minutos ele monta o básico, e <code>/ferramentas</code> instala o kit. Depois, volte a este guia para subir de nível: cada parte tem uma página com os três níveis e outra com os prompts. A página 3 resume o que mudou nesta edição, a 4 mostra o mapa e a 20 tem o checklist.</p>
+    <p><b>Antes de tudo.</b> Leia as páginas 5 a 7: sigilo, travas e como cobrar prova de que um trabalho está pronto.</p>
   </div>
-  <h2>Cinco palavras</h2>
-  <p class="lead" style="margin-top:6px">Elas aparecem no guia inteiro.</p>
+  <div class="pr"><div class="top"><span class="tag">Mande este PDF ao Claude</span><span class="where">Cole junto com o PDF</span></div>
+<pre>confira meu os contra cada nível deste guia. diga o que já está feito,
+o que falta e por qual nível começar.</pre>
+    <p class="tip">Já montou o seu OS com a primeira edição? Não precisa refazer nada: o prompt de atualização está na página 19.</p></div>
+  <h2>Sete palavras que aparecem no guia</h2>
   <div class="defs">
     <div><span class="k">Harness</span><span>Tudo o que está em volta do modelo: contexto, ferramentas e regras. O modelo é o mesmo para todo mundo; o harness é o que muda o resultado.</span></div>
     <div><span class="k">Contexto</span><span>O que o Claude enxerga numa sessão. Uma parte carrega sempre (o <code>CLAUDE.md</code>), outra só quando a tarefa pede (regras por área, skills, arquivos).</span></div>
     <div><span class="k">Memória</span><span>O que fica de uma sessão para a outra: arquivos de contexto, decisões e a memória automática do Claude Code.</span></div>
-    <div><span class="k">Skill</span><span>Um procedimento salvo que vira comando, como <code>/calibrar</code>. Fica em <code>.claude/skills/</code>.</span></div>
+    <div><span class="k">Skill</span><span>Uma pasta com um jeito de fazer salvo, que vira comando, como <code>/calibrar</code>. Fica em <code>.claude/skills/</code>.</span></div>
     <div><span class="k">Hook</span><span>Um script que roda sozinho num evento, como antes de um commit. Garante o que não pode depender de o modelo lembrar.</span></div>
+    <div><span class="k">Modo auto</span><span>O modo de permissão em que um verificador aprova os passos seguros e barra os arriscados. Você só é chamado quando a decisão é sua.</span></div>
+    <div><span class="k">Esforço</span><span>Quanto o Claude pensa antes de responder. O médio é o padrão e serve para quase tudo.</span></div>
   </div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>02 / 15</b></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>02 / 21</b></div>
 </section>
 
-<!-- 3 · MAPA -->
-<section class="page" id="p3">
-  <p class="kick">O mapa</p>
-  <h1>Os doze <span class="px">níveis</span></h1>
-  <p class="lead">Quatro partes, três níveis em cada uma. O <code>/onboarding</code> entrega o primeiro nível de Contexto e Memória. Suba um nível por vez, quando o anterior já fizer parte do seu dia.</p>
-  <div class="lv"><span></span><span class="h c1">NÍVEL 1</span><span class="h c2">NÍVEL 2</span><span class="h c3">NÍVEL 3</span></div>
-  <div class="map">
-    <div class="r"><div class="part"><span class="px">C</span><span>Contexto</span></div>
-      <div><b>O manual</b>CLAUDE.md curto que importa o AGENTS.md: quem você é e como trabalhar.<i>Página 6</i></div>
-      <div><b>O mapa das pastas</b>O Claude acha qualquer coisa abrindo 2 ou 3 arquivos.<i>Página 6</i></div>
-      <div><b>Regras por área</b>Instruções que só carregam na pasta certa.<i>Página 6</i></div></div>
-    <div class="r"><div class="part"><span class="px">M</span><span>Memória</span></div>
-      <div><b>Memória longa</b>Prioridades, decisões e voz em texto simples.<i>Página 8</i></div>
-      <div><b>Memória curta</b>Conversas enxutas e compactação com propósito.<i>Página 8</i></div>
-      <div><b>Memória que evolui</b>Nunca corrigir o Claude duas vezes na mesma coisa.<i>Página 8</i></div></div>
-    <div class="r"><div class="part"><span class="px">S</span><span>Skills</span></div>
-      <div><b>Skills de entrega</b>Cada entrega recorrente vira um comando.<i>Página 10</i></div>
-      <div><b>O modelo certo</b>Tarefa simples em modelo menor; revisão com olhar limpo.<i>Página 10</i></div>
-      <div><b>Skills que aprendem</b>Cada feedback deixa a skill mais afiada.<i>Página 10</i></div></div>
-    <div class="r"><div class="part"><span class="px">R</span><span>Rotinas</span></div>
-      <div><b>O ritual da semana</b>Quinze minutos às sextas que melhoram o sistema.<i>Página 12</i></div>
-      <div><b>Rotinas passivas</b>Só avisam quando há algo que importa, com teto de custo.<i>Página 12</i></div>
-      <div><b>Conectar com leveza</b>Cada sistema pelo caminho mais leve e aprovado.<i>Página 12</i></div></div>
+<!-- 3 · O QUE MUDOU -->
+<section class="page fit" id="p3">
+  <p class="kick">O que mudou nesta edição</p>
+  <h1>Fora do <span class="px">loop</span></h1>
+  <p class="lead">Em novembro de 2026, Lydia Hallie, do time do Claude Code na Anthropic, mostrou que boa parte das boas práticas do começo do ano ficou velha: os modelos passaram a fazer sozinhos o que antes você vigiava. Em dezembro, a Anthropic publicou o mesmo diagnóstico para quem monta harnesses: estrutura escrita para modelos antigos agora custa mais e não melhora o resultado.</p>
+  <div class="ba">
+    <div class="box"><span class="tag">Antes</span><p>Você conduzia cada sessão, aprovava cada comando, dizia não ao que era arriscado, conferia tudo no fim e abria cada conversa. Uma ou duas sessões por vez era o limite.</p></div>
+    <div class="box br"><span class="tag brand">Agora</span><p>O modelo, o Claude Code e as suas travas fazem a maior parte disso. As sessões rodam por horas, conferem o próprio trabalho e voltam a você só nas decisões que são suas.</p></div>
+  </div>
+  <h2>Seis mudanças, e onde estão no guia</h2>
+  <div class="chg">
+    <div><span class="n">1</span><b>Conduzir menos</b><span>Opus 5.5 no esforço médio e instruções simples, sem gritar.</span><i>PÁG. 3 E 9</i></div>
+    <div><span class="n">2</span><b>Aprovar menos</b><span>Modo auto: um verificador aprova o que é seguro.</span><i>PÁG. 6</i></div>
+    <div><span class="n">3</span><b>Dizer não antes</b><span>Bloqueios e o teste da reversibilidade.</span><i>PÁG. 6</i></div>
+    <div><span class="n">4</span><b>Provar que está pronto</b><span>Critério de pronto, revisor no fim e revisão por risco.</span><i>PÁG. 7</i></div>
+    <div><span class="n">5</span><b>Uma sessão mestre</b><span>Você fala com uma sessão; ela abre e confere as outras.</span><i>PÁG. 17</i></div>
+    <div><span class="n">6</span><b>Sair da frente</b><span>Menos passo a passo e menos rituais; auditar os arquivos e testar sem as skills.</span><i>PÁG. 9 E 13</i></div>
   </div>
   <div class="box">
-    <span class="tag">A ideia por trás dos doze</span>
-    <p style="margin-top:10px">O que faz um operating system funcionar não é a aparência, é como o contexto está organizado por baixo. Cada nível deixa o seu Claude mais barato, mais rápido ou melhor, e continua valendo quando um modelo novo chega.</p>
-    <p class="muted" style="font-size:10.5px">Estrutura inspirada no framework ARMS (Apps, Routines, Memory, Skills) do guia Agentic OS v2, da RoboNuggets, adaptada para o trabalho de um gestor de investimentos.</p>
+    <span class="tag">Por que tirar estrutura</span>
+    <p style="margin-top:10px">Num teste simples da Anthropic com tickets de atendimento, mandar o Claude repetir uma conferência depois de cada reembolso aumentou o custo por ticket em 23%, sem ganho de precisão; um revisor checando cada passo quase dobrou o custo. O próprio Claude Code cortou mais de 80% do seu prompt de sistema sem perda nos testes de código.</p>
   </div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>03 / 15</b></div>
+  <div class="box br">
+    <span class="tag brand">Modelo e esforço</span>
+    <p style="margin-top:10px">Para quase tudo, Opus 5.5 no esforço médio, o padrão na maioria dos planos. <code>/model</code> mostra o modelo e <code>/effort</code> muda o esforço: alto quando o acerto depende de um detalhe fácil de perder, baixo para ida e volta rápida. O máximo gasta muito mais e vale só para a sessão em que você liga. Se o trabalho sair raso, suba o esforço antes de escrever mais instruções.</p>
+  </div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>03 / 21</b></div>
 </section>
 
-<!-- 4 · NÍVEL ZERO -->
-<section class="page" id="p4">
-  <p class="kick">Nível zero</p>
+<!-- 4 · MAPA -->
+<section class="page fit" id="p4">
+  <p class="kick">O mapa</p>
+  <h1>Os quinze <span class="px">níveis</span></h1>
+  <p class="lead">Uma base e cinco partes, com três níveis em cada uma. O <code>/onboarding</code> entrega a base e o primeiro nível de Contexto e Memória. Suba um nível por vez, quando o anterior já fizer parte do seu dia.</p>
+  <div class="lv"><span></span><span class="h c1">NÍVEL 1</span><span class="h c2">NÍVEL 2</span><span class="h c3">NÍVEL 3</span></div>
+  <div class="map">
+    <div class="r base"><div class="part"><span class="px">0</span><span>Base</span></div>
+      <div><b>Sigilo e LGPD</b>Conta, dados e as travas que o repositório traz.<i>Página 5</i></div>
+      <div><b>Travas em camadas</b>Modo auto, bloqueios e o teste da reversibilidade.<i>Página 6</i></div>
+      <div><b>Pronto com prova</b>Critério de pronto, revisor e revisão por risco.<i>Página 7</i></div></div>
+    <div class="r"><div class="part"><span class="px">C</span><span>Contexto</span></div>
+      <div><b>O manual</b>Curto e sem gritar: objetivo, porquê e o que é pronto.<i>Página 9</i></div>
+      <div><b>O mapa das pastas</b>O Claude acha qualquer coisa abrindo 2 ou 3 arquivos.<i>Página 9</i></div>
+      <div><b>Regras por área</b>Instruções que só carregam na pasta certa.<i>Página 9</i></div></div>
+    <div class="r"><div class="part"><span class="px">M</span><span>Memória</span></div>
+      <div><b>Memória longa</b>Prioridades, decisões e voz em texto simples.<i>Página 11</i></div>
+      <div><b>Memória curta</b>Conversas enxutas e compactação com propósito.<i>Página 11</i></div>
+      <div><b>Memória que evolui</b>Nunca corrigir o Claude duas vezes na mesma coisa.<i>Página 11</i></div></div>
+    <div class="r"><div class="part"><span class="px">S</span><span>Skills</span></div>
+      <div><b>Skills suas</b>Faça uma vez com o Claude e transforme em skill.<i>Página 13</i></div>
+      <div><b>Skills dos outros</b>As da Anthropic e de diretórios, conferidas antes.<i>Página 13</i></div>
+      <div><b>Skills que aprendem</b>Melhoram com feedback e saem do caminho quando sobram.<i>Página 13</i></div></div>
+    <div class="r"><div class="part"><span class="px">F</span><span>Ferramentas</span></div>
+      <div><b>O kit</b>Python para Excel, Word, PowerPoint e PDF, instalado pelo /ferramentas.<i>Página 15</i></div>
+      <div><b>Web e navegador</b>Firecrawl para páginas públicas, Playwright e o seu Chrome.<i>Página 15</i></div>
+      <div><b>Conectar com leveza</b>Cada sistema pelo caminho mais leve e aprovado.<i>Página 15</i></div></div>
+    <div class="r"><div class="part"><span class="px">R</span><span>Rotinas</span></div>
+      <div><b>O ritual da semana</b>Quinze minutos às sextas que melhoram o sistema.<i>Página 17</i></div>
+      <div><b>Rotinas passivas</b>Só avisam quando há algo, com teto e alarme.<i>Página 17</i></div>
+      <div><b>Uma sessão mestre</b>Você fala com uma; ela abre e confere as outras.<i>Página 17</i></div></div>
+  </div>
+  <div class="box">
+    <span class="tag">A ideia por trás dos quinze</span>
+    <p style="margin-top:10px">O que faz um operating system funcionar não é a aparência, é como o contexto está organizado por baixo e quanto ele deixa o Claude trabalhar sozinho com segurança. Cada nível deixa o seu Claude mais barato, mais rápido ou melhor. Quando um modelo novo chega, revise: parte do que ajudava o antigo passa a atrapalhar.</p>
+    <p class="muted small">Estrutura inspirada no framework ARMS (Apps, Routines, Memory, Skills) do guia Agentic OS v2, da RoboNuggets, adaptada para o trabalho de um gestor de investimentos. Esta edição incorpora a palestra de Lydia Hallie, o artigo da Anthropic sobre harnesses e dois guias da RoboNuggets. Fontes na página 21.</p>
+  </div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>04 / 21</b></div>
+</section>
+
+<!-- 5 · BASE 1 · SIGILO -->
+<section class="page" id="p5">
+  <p class="kick">Base · 1 de 3</p>
   <div class="ph"><span class="px">0</span><h1>Sigilo e LGPD</h1></div>
   <p class="lead" style="margin-top:10px">Você conhece sigilo melhor do que ninguém. Aqui fica só o que muda quando o assunto é o Claude: dois ajustes seus e as travas que o repositório já traz.</p>
   <div class="sg">
@@ -223,13 +308,14 @@ h2{font-family:var(--disp);font-weight:500;font-size:22px;margin-top:30px}
     <div class="box"><span class="tag">III · Travas</span><h3>O que o repositório garante</h3><ul>
       <li><code>confidencial/</code> e <code>saidas/</code> nunca entram no Git.</li>
       <li>Um hook bloqueia commit de planilha, PDF, apresentação, CPF ou CNPJ.</li>
-      <li><code>git push</code> e acessos à web pedem a sua confirmação.</li></ul></div>
+      <li>O Claude não lê <code>.env</code> nem chaves; <code>git push</code>, abrir páginas e o Firecrawl pedem a sua confirmação.</li></ul></div>
   </div>
   <div class="box">
     <span class="tag brand">Regras de bolso</span>
     <ul style="margin:10px 0 0 16px;line-height:1.6">
       <li>Dado pessoal só quando a tarefa precisa, e nunca copiado para contexto, memória ou skills.</li>
       <li>Memória e <code>/calibrar</code> guardam jeitos de trabalhar, nunca números ou nomes de negócios em andamento.</li>
+      <li>Busca na web, inclusive pelo Firecrawl, só com informação pública. O nome de um alvo sigiloso também é informação.</li>
       <li>Remoto Git, só privado. O onboarding desliga o vínculo com o repositório de origem.</li>
     </ul>
   </div>
@@ -237,17 +323,82 @@ h2{font-family:var(--disp);font-weight:500;font-size:22px;margin-top:30px}
     <span class="tag">Um teste rápido</span>
     <p style="margin-top:10px">Peça ao Claude: <i>"crie um arquivo de teste com um CPF fictício e tente commitar"</i>. Se a trava responder "Commit bloqueado pela trava de sigilo", está tudo certo. Se o commit passar, rode <code>git config core.hooksPath .githooks</code> e tente de novo.</p>
   </div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>04 / 15</b></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>05 / 21</b></div>
 </section>
 
-<!-- 5 · PASTAS -->
-<section class="page" id="pf">
+<!-- 6 · BASE 2 · TRAVAS EM CAMADAS -->
+<section class="page fit" id="p6">
+  <p class="kick">Base · 2 de 3</p>
+  <h1>Travas em <span class="px">camadas</span></h1>
+  <p class="lead">Antes, você aprovava cada comando ou desligava as travas de vez. Agora, três camadas dizem sim e não por você, e você só é chamado quando a decisão é sua.</p>
+  <div class="chg l3">
+    <div><span class="n">1</span><b>O modelo</b><span>Os modelos atuais já evitam boa parte do que é perigoso sem que você peça.</span></div>
+    <div><span class="n">2</span><b>O modo auto</b><span>Ler e editar arquivos do projeto segue direto. O resto passa por um verificador, que barra rodar código baixado da internet, dado sensível indo para fora, apagar o que já existia e push forçado. Num teste da Anthropic, pessoas pegaram 14% dos comandos perigosos; o modo auto barrou 89%.</span></div>
+    <div><span class="n">3</span><b>Os bloqueios</b><span>Uma linha no <code>settings.json</code> barra a ação antes de o verificador opinar: não é palpite. O repositório já bloqueia ler <code>.env</code> e chaves, o push forçado e o <code>firecrawl parse</code>, que envia um arquivo seu para fora.</span></div>
+  </div>
+  <h2>O teste da reversibilidade</h2>
+  <p class="q">Se o Claude errar isso uma vez, dá para desfazer?</p>
+  <p class="lead" style="margin-top:2px">Se dá, deixe o modo auto decidir. Se não dá, vira bloqueio ou pede o seu ok.</p>
+  <div class="rv">
+    <div><span>Se o Claude errar</span><span>Dá para desfazer?</span><span>Então</span></div>
+    <div><span>Escreve um rascunho de memo errado</span><span>Sim, ele refaz</span><span class="ok">Modo auto</span></div>
+    <div><span>Reorganiza as pastas do seu OS</span><span>Sim, o Git volta</span><span class="ok">Modo auto</span></div>
+    <div><span>Erra um número numa planilha de trabalho</span><span>Sim, e a checagem pega</span><span class="ok">Modo auto</span></div>
+    <div><span>Manda um e-mail para um LP</span><span>Não, depois de enviado</span><span class="no">Seu ok</span></div>
+    <div><span>Lê uma chave, que fica na conversa</span><span>Não</span><span class="no">Bloqueio</span></div>
+    <div><span>Envia um arquivo de <code>confidencial/</code> a um site</span><span>Não</span><span class="no">Bloqueio e regra</span></div>
+    <div><span>Publica uma planilha do fundo no Git</span><span>Não, depois do push</span><span class="no">Hook</span></div>
+  </div>
+  <div class="pr"><div class="top"><span class="tag t1">Monte as suas camadas</span><span class="where">Cole no Claude Code</span></div>
+<pre>me entreviste para montar as camadas de confiança deste os.
+- poucas perguntas por vez sobre o trabalho que você faz para mim
+- separe cada tipo de ação com uma pergunta: se você errar uma vez,
+  dá para desfazer?
+- se dá, siga sem me perguntar
+- se não dá, como um e-mail para fora ou apagar uma pasta, bloqueie
+  ou peça o meu ok
+mostre a lista inteira antes de mudar qualquer configuração.</pre>
+    <p class="tip">Teste cada bloqueio novo com uma chave falsa num <code>.env</code> de teste, nunca com a real. O Claude Code 2.1.283 ou mais novo já começa no modo auto no terminal e no VS Code, a menos que a configuração da empresa diga outra coisa; Shift+Tab alterna os modos, e no app o seletor fica abaixo da caixa de mensagem. Para valer em todas as sessões: <code>"defaultMode": "auto"</code> dentro de <code>permissions</code>, no <code>~/.claude/settings.json</code>.</p></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>06 / 21</b></div>
+</section>
+
+<!-- 7 · BASE 3 · PRONTO COM PROVA -->
+<section class="page" id="p7">
+  <p class="kick">Base · 3 de 3</p>
+  <h1>Pronto com <span class="px">prova</span></h1>
+  <p class="lead">O Claude trabalha por horas sem você ver cada passo. Então a conferência muda de lugar: em vez de ler tudo no fim, você combina antes o que é pronto e recebe a prova.</p>
+  <div class="lvl"><span class="n c1">1</span><div><h3>Diga como é o pronto</h3>
+    <p>Em tarefa grande, ponha três coisas no pedido: o que é pronto, em palavras simples; uma checagem para cada parte (um número batendo com a planilha, o PDF aberto, uma conta refeita); e o resultado de cada checagem no fim, porque você não estava lá para ver.</p>
+    <p class="note">Não precisa pedir "confira de novo" em toda tarefa: o modelo atual já confere o próprio trabalho, e o pedido só encarece.</p></div></div>
+  <div class="pr" style="margin-top:14px"><div class="top"><span class="tag t1">Uma tarefa grande</span><span class="where">Cole no Claude Code</span></div>
+<pre>monte o one-pager da [empresa] para o comitê de terça.
+- pronto é: 1 página no nosso modelo, cada número batendo com a
+  planilha da pasta e com a fonte ao lado
+- divida em partes, cada uma com a sua checagem
+- no fim, me mostre o resultado de cada checagem</pre></div>
+  <div class="lvl"><span class="n c2">2</span><div><h3>Um revisor que não escreveu</h3>
+    <p>A sessão que fez o trabalho já se convenceu de cada escolha. O subagente <code>revisor</code> lê sem essa conversa, como o destinatário leria. Passe o pedido original junto, porque ele só sabe o que recebe. Pedido para achar problema, ele sempre acha: corrija os reais. Use no fim, não a cada passo.</p></div></div>
+  <div class="lvl"><span class="n c3">3</span><div><h3>Revisão por risco</h3>
+    <p>Quanto você confere depende do custo de um erro. O <code>risco.md</code> guarda os níveis, com exemplos do seu trabalho que o onboarding preenche.</p></div></div>
+  <div class="sg" style="margin-top:12px">
+    <div class="box"><span class="tag" style="background:var(--l1)">1 · Só o Claude</span><p style="margin-top:9px">Rascunho e resumo para você, organizar pastas, pesquisa pública. Sai depois das checagens.</p></div>
+    <div class="box"><span class="tag" style="background:var(--l2)">2 · Você</span><p style="margin-top:9px">O que outras pessoas do fundo leem: memo interno, material para o time. Revisor e você.</p></div>
+    <div class="box"><span class="tag" style="background:var(--l3)">3 · Você e mais um</span><p style="margin-top:9px">Número para comitê, LP ou contraparte; efeito jurídico ou financeiro. Fonte, revisor, você e mais uma pessoa.</p></div>
+  </div>
+  <p class="small muted" style="margin-top:12px">O nível 1 é tão seguro quanto as checagens. Na primeira vez que algo escapar, suba aquele tipo de trabalho um nível.</p>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>07 / 21</b></div>
+</section>
+
+<!-- 8 · PASTAS -->
+<section class="page" id="p8">
   <p class="kick">A organização</p>
   <h1>Como ficam as <span class="px">pastas</span></h1>
   <p class="lead">Tudo em texto simples: você abre e edita qualquer arquivo, e o Claude também. A cor diz o que entra no Git e o que nunca sai da sua máquina.</p>
 <div class="tree"><span class="y">meu-os/</span>
 ├── <span class="y">CLAUDE.md</span>             <span class="c"># lido em toda sessão; importa o AGENTS.md</span>
 ├── <span class="y">AGENTS.md</span>             <span class="c"># quem você é, como trabalhar, o mapa</span>
+├── risco.md              <span class="c"># quanto conferir antes de entregar</span>
+├── ferramentas.md        <span class="c"># o kit: para que serve e como instalar</span>
 ├── context/
 │   ├── sobre-mim.md      <span class="c"># cargo, rotina, como quer as respostas</span>
 │   ├── sobre-o-fundo.md  <span class="c"># o time, documentos, glossário</span>
@@ -262,49 +413,51 @@ h2{font-family:var(--disp);font-weight:500;font-size:22px;margin-top:30px}
 │       └── <span class="o">README.md</span>     <span class="c"># o que é, estado, próximo passo</span>
 ├── <span class="o">saidas/</span>               <span class="c"># o que o Claude gera, com data; fora do Git</span>
 ├── .claude/
-│   ├── skills/           <span class="c"># onboarding, calibrar, criar-skill + as suas</span>
+│   ├── skills/           <span class="c"># os comandos do OS + as suas</span>
 │   ├── rules/sigilo.md   <span class="c"># regras; outras nascem do seu trabalho</span>
 │   ├── agents/revisor.md <span class="c"># revisão com contexto limpo</span>
-│   └── settings.json     <span class="c"># permissões e hooks</span>
+│   └── settings.json     <span class="c"># bloqueios, permissões e hooks</span>
 └── scripts/hooks/        <span class="c"># travas automáticas de sigilo</span></div>
   <div class="legend">
-    <div class="box"><span class="tag" style="background:var(--l1)">Você edita</span><p><code>AGENTS.md</code>, <code>context/</code> e <code>decisoes/</code>. É a parte que diz quem você é. Entra no Git do seu repositório.</p></div>
-    <div class="box"><span class="tag" style="background:var(--l2)">O Claude cuida</span><p>Skills, regras e os <code>README.md</code> de cada tema crescem com o uso, sempre com o seu ok antes de gravar.</p></div>
+    <div class="box"><span class="tag" style="background:var(--l1)">Você edita</span><p><code>AGENTS.md</code>, <code>context/</code>, <code>risco.md</code> e <code>decisoes/</code>. É a parte que diz quem você é. Entra no Git do seu repositório.</p></div>
+    <div class="box"><span class="tag" style="background:var(--l2)">O Claude cuida</span><p>Skills, regras, <code>ferramentas.md</code> e os <code>README.md</code> de cada tema crescem com o uso, sempre com o seu ok antes de gravar.</p></div>
     <div class="box"><span class="tag" style="background:var(--l3)">Nunca sai daqui</span><p><code>confidencial/</code> e <code>saidas/</code> ficam só na sua máquina. O Git ignora e um hook bloqueia.</p></div>
   </div>
   <div class="box">
     <span class="tag brand">Depois do onboarding</span>
     <p style="margin-top:10px">Nada do seu trabalho vem pronto. As pastas de tema em <code>confidencial/</code> e a primeira skill nascem do que você contar que quer fazer com o sistema. Se o seu uso principal muda, a estrutura muda junto.</p>
   </div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>05 / 15</b></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>08 / 21</b></div>
 </section>
 
-<!-- 5 · CONTEXTO -->
-<section class="page" id="p5">
-  <p class="kick">Parte 1 de 4</p>
+<!-- 9 · CONTEXTO -->
+<section class="page" id="p9">
+  <p class="kick">Parte 1 de 5</p>
   <div class="ph"><span class="px">C</span><h1>Contexto</h1></div>
   <p class="lead" style="margin-top:8px">Contexto é o que o Claude enxerga quando você abre uma sessão. Tudo o que entra disputa a atenção dele, por isso o segredo é separar o que precisa estar sempre ali do que só aparece quando ajuda.</p>
   <div class="lvl"><span class="n c1">L1</span><div><h3>O manual</h3>
-    <p>O <code>CLAUDE.md</code> é lido no começo de toda sessão. No seu OS ele é curto e importa o <code>AGENTS.md</code>, onde ficam quem você é, como quer as respostas e o mapa das pastas. O <code>/onboarding</code> preenche tudo isso.</p>
+    <p>O <code>CLAUDE.md</code> é lido no começo de toda sessão. No seu OS ele é curto e importa o <code>AGENTS.md</code>, onde ficam quem você é, como quer as respostas, o mapa das pastas e o que conta como pronto. O <code>/onboarding</code> preenche tudo isso.</p>
     <ul><li><b>Curto e verdadeiro.</b> A documentação recomenda menos de 200 linhas. Acima disso, o Claude segue pior cada regra.</li>
-    <li><b>Dê o porquê.</b> Regra com motivo é seguida com bom senso. Maiúsculas e "nunca, sem exceção" fazem o modelo exagerar.</li></ul></div></div>
+    <li><b>Objetivo, porquê e pronto.</b> Diga o que quer, por quê e como é um bom resultado. Passo a passo só quando a ordem importa; regra que ficou velha sai.</li>
+    <li><b>Sem gritar.</b> Os modelos atuais seguem uma linha simples. IMPORTANTE e NUNCA em maiúsculas fazem o Claude aplicar a regra até onde ela não cabe. O que não pode falhar vira hook ou bloqueio.</li></ul>
+    <p class="note"><code>/doctor prompt-audit</code> revisa seus arquivos e aponta linha velha, gritada ou contraditória. Nada muda sem o seu ok.</p></div></div>
   <div class="lvl"><span class="n c2">L2</span><div><h3>O mapa das pastas</h3>
     <p>Em vez de um livro de regras, o manual funciona como um mapa: aponta para <code>context/</code>, <code>decisoes/</code> e para cada tema em <code>confidencial/</code>. Cada pasta de tema tem um <code>README.md</code> no topo com estado e próximo passo, como a ficha de um catálogo.</p>
     <p class="note">Texto simples basta. O Claude busca nos arquivos sozinho, sem banco vetorial.</p></div></div>
   <div class="lvl"><span class="n c3">L3</span><div><h3>Regras por área</h3>
-    <p>Arquivos em <code>.claude/rules/</code> com um campo <code>paths</code> só carregam quando o Claude mexe naquela pasta. O repositório já traz <code>sigilo.md</code>, que vale sempre. As outras nascem do seu trabalho: o que sempre cobram num tipo de documento, como o seu time escreve para quem é de fora.</p></div></div>
+    <p>Arquivos em <code>.claude/rules/</code> com um campo <code>paths</code> só carregam quando o Claude mexe naquela pasta. O repositório já traz <code>sigilo.md</code>, que vale sempre. As outras nascem do seu trabalho: o que sempre cobram num tipo de documento, como o seu time escreve para quem é de fora. Diga quando cada regra vale e por quê.</p></div></div>
   <div class="box">
     <span class="tag">Um teste rápido</span>
     <p style="margin-top:10px">Pergunte ao Claude onde está algo, como o último material de um tema. Se ele abrir dois ou três arquivos para responder, o mapa funciona. Se sair procurando em tudo, falta uma camada.</p>
   </div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>06 / 15</b></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>09 / 21</b></div>
 </section>
 
-<!-- 6 · CONTEXTO PROMPTS -->
-<section class="page" id="p6">
+<!-- 10 · CONTEXTO PROMPTS -->
+<section class="page" id="p10">
   <p class="kick">Contexto · prompts</p>
   <div class="pr"><div class="top"><span class="tag t1">Nível 1 · O manual</span><span class="where cmd">Comando do repositório</span></div>
-<pre>/onboarding</pre>
+<pre class="c">/onboarding</pre>
     <p class="tip">Cinco blocos de perguntas: você, o trabalho, fontes, sigilo e um texto seu colado sem edição. Para refazer só um bloco: <code>/onboarding sigilo</code>.</p></div>
   <div class="pr"><div class="top"><span class="tag t2">Nível 2 · O mapa das pastas</span><span class="where">Cole no Claude Code</span></div>
 <pre>organize meu os para você achar qualquer coisa abrindo 2 ou 3 arquivos.
@@ -318,16 +471,24 @@ mostre o novo mapa antes de mover qualquer coisa.</pre></div>
 <pre>crie uma regra por área para [o tipo de documento que eu mais produzo].
 - arquivo em .claude/rules/ com paths só das pastas daquele tema
 - me pergunte as 5 coisas que sempre cobram nesse documento e escreva
-  cada uma como regra, com o motivo
+  cada uma como regra, com o motivo e quando ela vale
 - nada de maiúsculas ou "nunca, sem exceção": explique o porquê
 mostre a regra antes de salvar.</pre>
     <p class="tip">Uma regra boa explica a família inteira de erros, não um caso. Se a regra começar a crescer demais, ela provavelmente é uma skill.</p></div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>07 / 15</b></div>
+  <div class="pr"><div class="top"><span class="tag">Manutenção · a cada três meses</span><span class="where cmd">Comando do Claude Code, depois cole</span></div>
+<pre class="c">/doctor prompt-audit</pre>
+<pre>passe pelos achados do prompt-audit um por um.
+- para cada linha que grita (IMPORTANTE, NUNCA, maiúsculas,
+  exclamações) ou que manda insistir, sugira uma versão simples de
+  uma linha que mantenha a regra, ou o corte se ela não serve mais
+- se a regra não pode falhar nunca, sugira um hook ou um bloqueio
+mostre cada linha antes e depois, e só mude com o meu ok.</pre></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>10 / 21</b></div>
 </section>
 
-<!-- 7 · MEMÓRIA -->
-<section class="page" id="p7">
-  <p class="kick">Parte 2 de 4</p>
+<!-- 11 · MEMÓRIA -->
+<section class="page" id="p11">
+  <p class="kick">Parte 2 de 5</p>
   <div class="ph"><span class="px">M</span><h1>Memória</h1></div>
   <p class="lead" style="margin-top:8px">Memória é tudo o que o Claude sabe sobre você e o seu trabalho e, tão importante quanto, a rapidez e o custo para achar isso.</p>
   <div class="lvl"><span class="n c1">L1</span><div><h3>Memória longa</h3>
@@ -336,7 +497,7 @@ mostre a regra antes de salvar.</pre>
     <p>É a janela de contexto, a mesa de trabalho de uma conversa. Quanto mais cheia, pior o Claude lembra de cada coisa e mais cara fica cada mensagem.</p>
     <ul><li><b>Uma tarefa por conversa.</b> Ao mudar de assunto, <code>/clear</code>. O OS recarrega sozinho.</li>
     <li><b>Compacte com propósito.</b> <code>/compact mantenha as decisões e os números com fonte</code>. Sem instrução, ele escolhe o que cortar.</li>
-    <li><b>Subagente para ler muito.</b> A leitura acontece fora da sua conversa, e só a conclusão volta.</li></ul>
+    <li><b>Subagente quando compensa.</b> Para ler muitos arquivos, a leitura acontece fora da sua conversa e só a conclusão volta. Tarefa simples, direto.</li></ul>
     <p class="note"><code>/context</code> mostra o que está ocupando a mesa agora.</p></div></div>
   <div class="lvl"><span class="n c3">L3</span><div><h3>Memória que evolui</h3>
     <p>Se você precisou corrigir o Claude duas vezes na mesma coisa, a memória falhou. Na primeira correção que deve durar, digite <code>/calibrar</code>: ele acha o princípio por trás do erro e grava no lugar certo.</p>
@@ -345,13 +506,13 @@ mostre a regra antes de salvar.</pre>
       <div><span>Regra de um tema ou documento</span><span>.claude/rules/ com paths</span></div>
       <div><span>Procedimento que se repete</span><span>Uma skill</span></div>
       <div><span>Fato sobre você, o fundo ou a semana</span><span>context/</span></div>
-      <div><span>Algo que não pode falhar nunca</span><span>Hook ou permissão</span></div>
+      <div><span>Algo que não pode falhar nunca</span><span>Hook ou bloqueio</span></div>
     </div></div></div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>08 / 15</b></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>11 / 21</b></div>
 </section>
 
-<!-- 8 · MEMÓRIA PROMPTS -->
-<section class="page" id="p8">
+<!-- 12 · MEMÓRIA PROMPTS -->
+<section class="page" id="p12">
   <p class="kick">Memória · prompts</p>
   <div class="pr"><div class="top"><span class="tag t1">Nível 1 · Memória longa</span><span class="where">Cole no Claude Code</span></div>
 <pre>monte minha memória longa em texto simples.
@@ -378,45 +539,50 @@ mostre a mudança no CLAUDE.md antes de salvar.</pre>
 - uma vez por mês, liste regras velhas ou contraditórias para eu limpar
 não mude nada sem a minha aprovação.</pre>
     <p class="tip">Uma boa calibração costuma deixar o arquivo mais curto, não mais longo.</p></div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>09 / 15</b></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>12 / 21</b></div>
 </section>
 
-<!-- 9 · SKILLS -->
-<section class="page" id="p9">
-  <p class="kick">Parte 3 de 4</p>
+<!-- 13 · SKILLS -->
+<section class="page" id="p13">
+  <p class="kick">Parte 3 de 5</p>
   <div class="ph"><span class="px">S</span><h1>Skills</h1></div>
-  <p class="lead" style="margin-top:8px">Skills são procedimentos salvos que o Claude segue quando você chama. No contexto fica só o nome e a descrição de cada uma; o corpo entra quando ela é usada.</p>
-  <div class="lvl"><span class="n c1">L1</span><div><h3>Skills de entrega</h3>
-    <p>O repositório não vem com skills do seu trabalho: elas nascem do que você contar no onboarding, sob medida. Depois, toda tarefa feita três vezes merece a sua. Três tipos funcionam bem:</p>
-    <ul><li><b>Procedimento:</b> passos fixos, sempre na mesma ordem.</li>
-    <li><b>Base de referência:</b> exemplos que se consultam, como os seus melhores textos. Para não engessar, peça que 8 de 10 ideias sigam as referências e 2 tragam algo novo.</li>
-    <li><b>Artefato:</b> documento com cara padronizada, gerado sempre do mesmo template.</li></ul></div></div>
-  <div class="lvl"><span class="n c2">L2</span><div><h3>O modelo certo</h3>
-    <p>Nem toda skill precisa do modelo maior. Formatar, classificar a inbox ou checar ortografia rodam bem com <code>model: haiku</code> ou <code>sonnet</code> no topo do arquivo, gastando menos do seu limite. Análises e textos longos continuam no maior.</p>
-    <p class="note">Entrega importante passa pelo subagente <code>revisor</code>, que lê sem o viés da conversa que a produziu.</p></div></div>
-  <div class="lvl"><span class="n c3">L3</span><div><h3>Skills que aprendem</h3>
-    <p>Quanto mais você usa uma skill, melhor ela deve ficar. Quando você corrigir um resultado, o <code>/calibrar</code> leva a lição para dentro da skill ou do template, e o próximo já sai certo. É uma versão simples da mesma ideia que os laboratórios usam para treinar modelos: feedback que vira comportamento.</p></div></div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>10 / 15</b></div>
+  <p class="lead" style="margin-top:8px">Uma skill é uma pasta com um <code>SKILL.md</code>: nome e descrição no topo, o jeito de fazer embaixo e, se ajudar, exemplos e templates ao lado. No começo da sessão o Claude vê só o nome e a descrição de cada uma; o resto entra quando a tarefa pede. Por isso a descrição decide se a skill será usada: diga o que ela faz e quando usar.</p>
+  <div class="lvl"><span class="n c1">L1</span><div><h3>Skills suas</h3>
+    <p>Não escreva à mão. O melhor caminho: faça a tarefa uma vez com o Claude, corrigindo como faria com um analista novo, e no fim peça para transformar a sessão em skill. As suas correções viram a skill. O <code>/criar-skill</code> faz isso com o Skill Creator da Anthropic, que segue as boas práticas atuais. Tipos que funcionam bem:</p>
+    <ul><li><b>Procedimento:</b> passos fixos, quando a ordem importa.</li>
+    <li><b>Base de dados:</b> aponta onde está cada informação, como a ficha de cada empresa acompanhada.</li>
+    <li><b>Artefato:</b> memo ou one-pager gerado sempre do mesmo template.</li>
+    <li><b>Definição e uma linha:</b> o que você quer dizer com "pronto para o comitê"; "me entreviste sobre o plano, uma pergunta por vez".</li></ul>
+    <p class="note">No app do Claude para Mac, nos planos Pro, Max, Ultra e Team, Record a skill grava a tela enquanto você faz e narra a tarefa. Fora disso, faça uma vez com o Claude e mande prints.</p></div></div>
+  <div class="lvl"><span class="n c2">L2</span><div><h3>Skills dos outros</h3>
+    <p>Muita skill útil já existe, de graça. Comece pelas de documento da Anthropic, para Excel, PowerPoint, Word e PDF. Depois, peça ao Claude para olhar um diretório, como o do app ou o skills.sh, e recomendar as que servem para você.</p>
+    <ul><li><b>Confira antes.</b> Skill pode rodar código: trate como instalar um programa. Peça ao Claude para ler cada arquivo e apontar o que mande dados para fora.</li>
+    <li><b>Faça sua.</b> Depois de instalar, peça para adaptar às suas pastas, ferramentas e jeito de trabalhar.</li></ul></div></div>
+  <div class="lvl"><span class="n c3">L3</span><div><h3>Skills que aprendem, e que saem do caminho</h3>
+    <p>Quando você corrigir um resultado, o <code>/calibrar</code> leva a lição para dentro da skill, e o próximo já sai certo. O contrário também vale: modelo novo às vezes faz melhor sem as instruções detalhadas escritas para o antigo. A cada poucos meses, rode uma tarefa com e sem a skill e compare. Se sem ela sai igual ou melhor, enxugue ou apague.</p>
+    <p class="note"><code>claude --disable-slash-commands</code> abre uma sessão sem nenhuma skill.</p></div></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>13 / 21</b></div>
 </section>
 
-<!-- 10 · SKILLS PROMPTS -->
-<section class="page" id="p10">
+<!-- 14 · SKILLS PROMPTS -->
+<section class="page" id="p14">
   <p class="kick">Skills · prompts</p>
   <div class="pr"><div class="top"><span class="tag t1">Nível 1 · Uma skill sua</span><span class="where cmd">/criar-skill ou cole</span></div>
-<pre>transforme a tarefa que eu mais repito em uma skill.
-- descubra qual pelo que fizemos nas últimas sessões, ou me pergunte
+<pre>vamos fazer esta tarefa juntos uma vez: [a tarefa que mais se repete].
+- preste atenção em cada correção minha
+- no fim, transforme a sessão numa skill com o skill creator
 - guarde um exemplo bom em referencias/ e deixe o SKILL.md curto
-- se a skill gerar ideias, 8 de 10 seguem as referências e 2 trazem
-  algo novo
-mostre a skill antes de salvar.</pre></div>
-  <div class="pr"><div class="top"><span class="tag t2">Nível 2 · O modelo certo</span><span class="where">Cole no Claude Code</span></div>
-<pre>rode cada skill no tamanho certo de modelo.
-- skills de passos fixos, como formatar ou classificar a inbox, com
-  model: haiku ou sonnet no topo
-- análises e textos longos continuam no modelo maior
-- entregas importantes passam pelo subagente revisor antes de vir
-  para mim
-me mostre o que mudou em cada skill.</pre></div>
+mostre a skill antes de salvar.</pre>
+    <p class="tip">No fim de qualquer tarefa, basta dizer "transforme o que fizemos numa skill". O Skill Creator se instala pelo <code>/ferramentas</code>.</p></div>
+  <div class="pr"><div class="top"><span class="tag t2">Nível 2 · Skills dos outros</span><span class="where cmd">Digite no Claude Code, depois cole</span></div>
+<pre class="c">/plugin marketplace add anthropics/skills
+/plugin install document-skills@anthropic-agent-skills</pre>
+<pre>procure no skills.sh skills que sirvam para o meu trabalho.
+- recomende no máximo 3, com o que cada uma faz
+- antes de instalar, leia cada arquivo e aponte o que mande dados
+  para fora
+- depois de instalar, adapte às minhas pastas e ao meu jeito
+não instale nada sem o meu ok.</pre></div>
   <div class="pr"><div class="top"><span class="tag t3">Nível 3 · Skills que aprendem</span><span class="where">Cole no Claude Code</span></div>
 <pre>faça minha skill mais usada melhorar a cada feedback.
 - descubra qual skill eu mais uso
@@ -425,32 +591,80 @@ me mostre o que mudou em cada skill.</pre></div>
   não mais longa
 - mantenha um registro curto do que mudou e por quê
 comece por uma skill. mostre a mudança antes de salvar.</pre>
-    <p class="tip">A melhor correção é um princípio que explica o erro, não mais uma regra empilhada sobre a anterior.</p></div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>11 / 15</b></div>
+    <p class="tip">Para o teste sem skills, cole numa tarefa real: <i>"faça isto sem usar minhas skills e compare com a versão de sempre"</i>.</p></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>14 / 21</b></div>
 </section>
 
-<!-- 11 · ROTINAS -->
-<section class="page" id="p11">
-  <p class="kick">Parte 4 de 4</p>
-  <div class="ph"><span class="px">R</span><h1>Rotinas e conexões</h1></div>
-  <p class="lead" style="margin-top:8px">Rotinas são tarefas que rodam sem você digitar nada. Conexões são os sistemas que o Claude alcança. Juntas, tiram trabalho da sua frente sem abrir brecha de sigilo.</p>
+<!-- 15 · FERRAMENTAS -->
+<section class="page" id="p15">
+  <p class="kick">Parte 4 de 5</p>
+  <div class="ph"><span class="px">F</span><h1>Ferramentas</h1></div>
+  <p class="lead" style="margin-top:8px">Ferramentas são o que o Claude usa para agir: abrir a planilha, ler a página, clicar no site. Ele rende mais com poucas ferramentas gerais, como a linha de comando e o Python, do que com muitas específicas. O kit abaixo é o núcleo do que usamos no nosso OS.</p>
+  <div class="lvl"><span class="n c1">L1</span><div><h3>O kit</h3>
+    <p>Python com as bibliotecas de Excel, Word, PowerPoint e PDF, Node.js e Git, mais as skills de documento da Anthropic e o Skill Creator. Com isso o Claude abre o modelo do time, monta o arquivo e confere o resultado abrindo o que gerou. O <code>/ferramentas</code> mostra o que já está instalado e instala o resto, um por vez, com o seu ok.</p>
+    <p class="note">Máquina do fundo pode exigir o TI para instalar. O <code>/ferramentas</code> para no item bloqueado e diz o que pedir.</p></div></div>
+  <div class="lvl"><span class="n c2">L2</span><div><h3>Web e navegador</h3>
+    <div class="tb tools">
+      <div><span>Firecrawl</span><span>Busca e leitura de páginas públicas inteiras, em texto limpo: site da empresa, notícias, documentos públicos. É um serviço externo.</span></div>
+      <div><span>Playwright</span><span>Um navegador que o Claude controla na sua máquina: sites que só abrem com JavaScript, prints, download de relatório público, conferir o visual do que ele gerou.</span></div>
+      <div><span>Claude in Chrome</span><span>O seu Chrome, com os seus logins, para sites sem conector. Aprove site a site.</span></div>
+    </div>
+    <p class="note">O Firecrawl recebe o que você busca e as páginas que lê: nome de alvo de processo sigiloso não vai em busca externa, e o repositório pede o seu ok antes de cada uso. O Claude in Chrome age como você em qualquer site em que você está logado, inclusive e-mail e sistemas do fundo: libere só os sites de <code>conexoes.md</code>.</p></div></div>
+  <div class="lvl"><span class="n c3">L3</span><div><h3>Conectar com leveza</h3>
+    <p>Primeiro, confira se o sistema está liberado em <code>conexoes.md</code>. Depois, o caminho mais leve que funcione: arquivo exportado na pasta, script na sua máquina, conector oficial do Claude aprovado pelo TI (Microsoft 365, Google), busca na web, navegador, API e, por último, MCP. Cada MCP é mais um serviço com acesso aos seus dados e soma instruções ao contexto; mantenha poucos.</p></div></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>15 / 21</b></div>
+</section>
+
+<!-- 16 · FERRAMENTAS PROMPTS -->
+<section class="page" id="p16">
+  <p class="kick">Ferramentas · prompts</p>
+  <div class="pr"><div class="top"><span class="tag t1">Nível 1 · O kit</span><span class="where cmd">Comando do repositório</span></div>
+<pre class="c">/ferramentas</pre>
+    <p class="tip">Mostra o que já está instalado, instala o que você escolher, um por vez, e testa. Para uma só: <code>/ferramentas firecrawl</code>. Comandos de cada sistema e cuidados de sigilo em <code>ferramentas.md</code>.</p></div>
+  <div class="pr"><div class="top"><span class="tag t2">Nível 2 · Web e navegador</span><span class="where">Cole no Claude Code</span></div>
+<pre>teste as ferramentas de web com um caso público.
+- com o firecrawl, busque as notícias mais recentes sobre [um setor
+  que eu acompanho] e leia a mais relevante inteira
+- com o playwright, abra [um site público], tire um print e salve
+  em saidas/ com a data
+- me diga quantos créditos do firecrawl isso gastou
+nada de confidencial/ ou nome de processo sigiloso na busca.</pre>
+    <p class="tip">O login do Firecrawl é seu: <code>firecrawl login --browser</code>. Para usar o seu Chrome, abra o Claude Code com <code>claude --chrome</code>.</p></div>
+  <div class="pr"><div class="top"><span class="tag t3">Nível 3 · Conectar com leveza</span><span class="where">Cole no Claude Code</span></div>
+<pre>conecte o claude ao [sistema], pelo caminho mais leve.
+- confira primeiro se o sistema está liberado em conexoes.md; se não
+  estiver, pare e me pergunte
+- ordem: arquivo exportado, script na minha máquina, conector oficial,
+  busca na web, navegador, api e, por último, mcp
+- se precisar de chave, eu coloco num arquivo .env, nunca no chat
+- teste com uma leitura real e registre em conexoes.md
+diga o que escolheu e por quê.</pre></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>16 / 21</b></div>
+</section>
+
+<!-- 17 · ROTINAS E SESSÕES -->
+<section class="page" id="p17">
+  <p class="kick">Parte 5 de 5</p>
+  <div class="ph"><span class="px">R</span><h1>Rotinas e sessões</h1></div>
+  <p class="lead" style="margin-top:8px">Rotinas são tarefas que rodam sem você digitar nada. Sessões são as conversas em que o Claude trabalha. Com os modelos atuais, uma sessão aguenta horas de trabalho, e você entra só nas decisões que são suas.</p>
   <div class="lvl"><span class="n c1">L1</span><div><h3>O ritual da semana</h3>
-    <p>Toda sexta, <code>/revisao-semanal</code>: o que andou e o que travou, prioridades da próxima semana, arrumação da inbox e das fichas das empresas, e no máximo três sugestões do que transformar em skill ou rotina. São quinze minutos que fazem o sistema melhorar toda semana.</p>
+    <p>Toda sexta, <code>/revisao-semanal</code>: o que andou e o que travou, prioridades da próxima semana, arrumação da inbox e das fichas, e no máximo três sugestões do que transformar em skill ou rotina. Uma vez por trimestre, ela também sugere a auditoria dos seus arquivos e o teste sem skills.</p>
     <p class="note">O hook de início de sessão já avisa quando as prioridades passam de 10 dias sem revisão.</p></div></div>
   <div class="lvl"><span class="n c2">L2</span><div><h3>Rotinas passivas</h3>
-    <p>Rotina ativa entrega algo para você revisar toda vez. Rotina passiva roda em segundo plano e só avisa quando acha algo que importa. Com dez rotinas ativas, você ganha dez coisas para revisar por semana; prefira as passivas.</p>
-    <ul><li>Notícia pública relevante sobre um tema que você acompanha.</li>
-    <li>Um prazo chegando.</li>
-    <li>Arquivo novo em <code>confidencial/inbox/</code> esperando classificação.</li></ul>
-    <p class="note">Toda rotina gasta limite ou crédito. Saiba quanto cada uma custa e ponha teto nas mais caras.</p></div></div>
-  <div class="lvl"><span class="n c3">L3</span><div><h3>Conectar com leveza</h3>
-    <p>Primeiro, confira se o sistema está liberado em <code>conexoes.md</code>. Depois, escolha o caminho mais leve que funcione: arquivo exportado na pasta, ferramenta do próprio fabricante, linha de comando, API e, por último, MCP. Cada MCP conectado ocupa contexto em toda sessão, mesmo sem uso; mantenha poucos.</p></div></div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>12 / 15</b></div>
+    <p>Rotina ativa entrega algo para você revisar toda vez; a passiva roda em segundo plano e só avisa quando acha algo que importa, como notícia pública sobre um tema que você acompanha, um prazo chegando ou arquivo novo na inbox. Prefira as passivas. Toda rotina precisa de um teto de custo e de um jeito de avisar quando algo quebra, como um arquivo que sumiu ou um login vencido.</p>
+    <p class="note"><code>/goal</code> seguido de uma condição faz o Claude continuar até ela bater. Escreva uma condição que dê para conferir e um limite, como "ou pare depois de 20 rodadas".</p></div></div>
+  <div class="lvl"><span class="n c3">L3</span><div><h3>Uma sessão mestre</h3>
+    <p>Em vez de abrir e vigiar várias conversas, você fala com uma só. Ela divide o trabalho, abre uma sessão por tarefa, confere o que volta contra o pronto e devolve o que faltar. Funciona porque a mestre vê o relatório de cada uma, não cada passo, e fica limpa por muito tempo.</p>
+    <ul><li><b>Dois modelos, se o plano permitir.</b> A mestre decide e julga; as outras fazem. Fable ou Opus na mestre, Opus ou Sonnet nas outras.</li>
+    <li><b>Um conselheiro.</b> <code>/advisor</code> deixa o modelo que trabalha consultar um mais forte nas decisões. É experimental e gasta mais.</li>
+    <li><b>Sem organograma de agentes.</b> Papéis fixos, como um agente analista e um agente jurídico, dividem o contexto do jeito errado. Um agente com boas skills costuma render mais.</li></ul>
+    <p class="note">Versões novas do Claude Code já abrem sessões sozinhas, como na aba Code do app. Onde isso não existir, subagentes dão um efeito parecido.</p></div></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>17 / 21</b></div>
 </section>
 
-<!-- 12 · ROTINAS PROMPTS -->
-<section class="page" id="p12">
-  <p class="kick">Rotinas · prompts</p>
+<!-- 18 · ROTINAS PROMPTS -->
+<section class="page" id="p18">
+  <p class="kick">Rotinas e sessões · prompts</p>
   <div class="pr"><div class="top"><span class="tag t1">Nível 1 · O ritual da semana</span><span class="where">Cole no Claude Code</span></div>
 <pre>quero fazer a revisão semanal toda sexta.
 - se o meu claude tiver tarefas agendadas, agende /revisao-semanal
@@ -463,55 +677,68 @@ mostre como ficou antes de ativar.</pre></div>
 - passiva: só me avisa quando acha algo que vale a pena
 - ideias: notícia pública sobre um tema que acompanho, um prazo
   chegando, arquivo novo na inbox
-- para cada uma: o que faz, quando roda, custo estimado por semana e
-  um teto
+- para cada uma: o que faz, quando roda, custo estimado por semana,
+  um teto e como me avisa se algo quebrar
 - nada de confidencial/ em serviço externo
 não crie nada até eu escolher.</pre></div>
-  <div class="pr"><div class="top"><span class="tag t3">Nível 3 · Conectar com leveza</span><span class="where">Cole no Claude Code</span></div>
-<pre>conecte o claude ao [sistema], pelo caminho mais leve.
-- confira primeiro se o sistema está liberado em conexoes.md; se não
-  estiver, pare e me pergunte
-- ordem: arquivo exportado, ferramenta do fabricante, linha de comando,
-  api e, por último, mcp
-- se precisar de chave, eu coloco num arquivo .env, nunca no chat
-- teste com uma leitura real e registre em conexoes.md
-diga o que escolheu e por quê.</pre></div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>13 / 15</b></div>
+  <div class="pr"><div class="top"><span class="tag t3">Nível 3 · Uma sessão mestre</span><span class="where">Cole no Claude Code</span></div>
+<pre>seja a minha sessão mestre para esta lista: [as tarefas].
+- abra uma sessão para cada tarefa que valer a pena separar
+- dê a cada uma o objetivo, o porquê e o que conta como pronto
+- confira o que voltar contra o pronto e devolva o que faltar
+- me chame só nas decisões que são minhas
+no fim, um resumo curto: o que ficou pronto, o que não e por quê.</pre>
+    <p class="tip">A mestre também segue o <code>risco.md</code>: trabalho de nível 2 ou 3 passa pelo revisor antes de chegar a você.</p></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>18 / 21</b></div>
 </section>
 
-<!-- 13 · PARA COMEÇAR -->
-<section class="page" id="p13">
+<!-- 19 · PARA COMEÇAR -->
+<section class="page fit" id="p19">
   <p class="kick">Para começar</p>
   <h1>Do clone ao <span class="px">hábito</span></h1>
   <p class="lead">Três comandos para instalar. Depois, uma semana usando em tarefas reais que você já faria de qualquer jeito.</p>
-  <div class="term"><span class="p">$</span> git clone github.com/jvpradomac/os meu-os<br><span class="p">$</span> cd meu-os<br><span class="p">$</span> claude<br><span class="p">›</span> /onboarding</div>
+  <div class="term"><span class="p">$</span> git clone https://github.com/jvpradomac/OS meu-os<br><span class="p">$</span> cd meu-os<br><span class="p">$</span> claude<br><span class="p">›</span> /onboarding<br><span class="p">›</span> /ferramentas</div>
   <h2>A primeira semana</h2>
   <div class="steps">
-    <div class="box"><span class="d">DIA 1</span><h3>Configurar</h3><code>/onboarding</code><p>Responda os cinco blocos e faça a primeira tarefa real ainda na mesma conversa.</p></div>
-    <div class="box"><span class="d">DIAS 2 A 4</span><h3>Usar e corrigir</h3><code>/calibrar</code><p>Use nas tarefas do dia. Cada correção que deve durar vira regra.</p></div>
+    <div class="box"><span class="d">DIA 1</span><h3>Configurar</h3><code>/onboarding</code><p>Responda os cinco blocos, instale o kit com <code>/ferramentas</code> e faça a primeira tarefa real.</p></div>
+    <div class="box"><span class="d">DIAS 2 A 4</span><h3>Usar e corrigir</h3><code>/calibrar</code><p>Use nas tarefas do dia, com o critério de pronto nas grandes. Cada correção que deve durar vira regra.</p></div>
     <div class="box"><span class="d">SEXTA</span><h3>Fechar a semana</h3><code>/revisao-semanal</code><p>Prioridades da próxima semana e até três sugestões do que automatizar.</p></div>
     <div class="box"><span class="d">SEMANA 2</span><h3>Uma skill sua</h3><code>/criar-skill</code><p>A tarefa que mais se repetiu vira comando. Depois, a primeira rotina passiva.</p></div>
   </div>
+  <div class="pr"><div class="top"><span class="tag brand">Já tem a primeira edição?</span><span class="where">Cole no Claude Code, na pasta do seu OS</span></div>
+<pre>atualize meu os para a edição de dezembro de github.com/jvpradomac/OS.
+- baixe a versão nova numa pasta temporária, sem adicionar remoto
+- traga os arquivos novos e as mudanças em CLAUDE.md, .claude/,
+  scripts/, .githooks/, .gitignore e guia/
+- onde eu também mudei (sigilo.md, CLAUDE.md), junte as duas versões
+- não substitua AGENTS.md, context/, decisoes/, conexoes.md,
+  confidencial/ nem saidas/: proponha só as seções novas
+- se risco.md chegar em branco, rode /onboarding sigilo
+mostre cada diferença antes de aplicar.</pre></div>
   <h2>Os comandos do repositório</h2>
-  <div class="cmds">
-    <div><code>/onboarding</code><span>Entrevista de 20 minutos que monta o seu OS</span></div>
-    <div><code>/calibrar</code><span>Transforma uma correção em regra permanente</span></div>
-    <div><code>/revisao-semanal</code><span>Fecha a semana e sugere o que automatizar</span></div>
-    <div><code>/criar-skill</code><span>Uma tarefa repetida vira comando seu</span></div>
-    <div><code>revisor</code><span>Subagente que revisa entregas importantes com olhar limpo</span></div>
+  <div class="cc">
+    <div><code>/onboarding</code><span>Monta o seu OS em 20 minutos</span></div>
+    <div><code>/ferramentas</code><span>Confere e instala o kit</span></div>
+    <div><code>/calibrar</code><span>Uma correção vira regra</span></div>
+    <div><code>/revisao-semanal</code><span>Fecha a semana às sextas</span></div>
+    <div><code>/criar-skill</code><span>Tarefa feita vira comando</span></div>
+    <div><code>/atualizar-os</code><span>Traz uma versão nova do OS</span></div>
+    <div><code>revisor</code><span>Revisa no fim, com olhar limpo</span></div>
   </div>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>14 / 15</b></div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>19 / 21</b></div>
 </section>
 
-<!-- 14 · CHECKLIST -->
-<section class="page" id="p14">
+<!-- 20 · CHECKLIST -->
+<section class="page" id="p20">
   <p class="kick">Resumo</p>
   <h1>O <span class="px">checklist</span></h1>
-  <p class="lead">Treze itens, um teste cada. Marque conforme for subindo.</p>
-  <div class="ck"><span class="px">0</span><div><p class="t">Sigilo</p>
-    <div class="i"><span>N0</span><span>Treinamento desligado, o mínimo de dados e a trava de commit testada.</span><i></i></div></div></div>
+  <p class="lead">Dezoito itens, um teste cada. Marque conforme for subindo.</p>
+  <div class="ck"><span class="px">0</span><div><p class="t">Base</p>
+    <div class="i"><span>B1</span><span>Treinamento desligado, o mínimo de dados e a trava de commit testada.</span><i></i></div>
+    <div class="i"><span>B2</span><span>Modo auto ligado e o <code>.env</code> bloqueado, testado com uma chave falsa.</span><i></i></div>
+    <div class="i"><span>B3</span><span><code>risco.md</code> com exemplos seus, e tarefa grande sempre com critério de pronto.</span><i></i></div></div></div>
   <div class="ck"><span class="px">C</span><div><p class="t">Contexto</p>
-    <div class="i"><span>L1</span><span>O manual tem menos de 200 linhas e diz quem você é e como trabalhar.</span><i></i></div>
+    <div class="i"><span>L1</span><span>O manual tem menos de 200 linhas, não grita e diz quem você é e como trabalhar.</span><i></i></div>
     <div class="i"><span>L2</span><span>O Claude acha qualquer coisa abrindo 2 ou 3 arquivos.</span><i></i></div>
     <div class="i"><span>L3</span><span>O jeito do fundo em cada tema vive numa regra por área.</span><i></i></div></div></div>
   <div class="ck"><span class="px">M</span><div><p class="t">Memória</p>
@@ -519,15 +746,53 @@ diga o que escolheu e por quê.</pre></div>
     <div class="i"><span>L2</span><span>Uma tarefa por conversa e compactação com propósito.</span><i></i></div>
     <div class="i"><span>L3</span><span>Você nunca corrige o Claude duas vezes na mesma coisa.</span><i></i></div></div></div>
   <div class="ck"><span class="px">S</span><div><p class="t">Skills</p>
-    <div class="i"><span>L1</span><span>Cada entrega recorrente tem um comando.</span><i></i></div>
-    <div class="i"><span>L2</span><span>Tarefas simples rodam no menor modelo que dá conta.</span><i></i></div>
-    <div class="i"><span>L3</span><span>A skill mais usada melhora com o seu feedback.</span><i></i></div></div></div>
-  <div class="ck"><span class="px">R</span><div><p class="t">Rotinas e conexões</p>
-    <div class="i"><span>L1</span><span>A revisão semanal acontece toda sexta.</span><i></i></div>
-    <div class="i"><span>L2</span><span>As rotinas só avisam quando há algo, e as caras têm teto.</span><i></i></div>
+    <div class="i"><span>L1</span><span>A tarefa que mais se repete virou skill, feita uma vez com o Claude.</span><i></i></div>
+    <div class="i"><span>L2</span><span>As skills de documento estão instaladas, e toda skill de fora foi conferida antes.</span><i></i></div>
+    <div class="i"><span>L3</span><span>A skill mais usada melhora com feedback e já passou pelo teste sem skills.</span><i></i></div></div></div>
+  <div class="ck"><span class="px">F</span><div><p class="t">Ferramentas</p>
+    <div class="i"><span>L1</span><span>O kit está instalado e registrado em <code>ferramentas.md</code>.</span><i></i></div>
+    <div class="i"><span>L2</span><span>Firecrawl e Playwright testados num caso público.</span><i></i></div>
     <div class="i"><span>L3</span><span>Cada sistema aprovado entra pelo caminho mais leve.</span><i></i></div></div></div>
-  <p style="margin-top:22px;font-family:var(--disp);font-size:16px;font-weight:500">Mais barato, mais rápido, melhor. <span class="px" style="font-size:18px">Toda semana.</span></p>
-  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>15 / 15</b></div>
+  <div class="ck"><span class="px">R</span><div><p class="t">Rotinas e sessões</p>
+    <div class="i"><span>L1</span><span>A revisão semanal acontece toda sexta.</span><i></i></div>
+    <div class="i"><span>L2</span><span>As rotinas só avisam quando há algo, com teto de custo e alarme.</span><i></i></div>
+    <div class="i"><span>L3</span><span>Tarefa com várias partes vai para uma sessão mestre.</span><i></i></div></div></div>
+  <p style="margin-top:18px;font-family:var(--disp);font-size:16px;font-weight:500">Mais barato, mais rápido, melhor. <span class="px" style="font-size:18px">Toda semana.</span></p>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>20 / 21</b></div>
+</section>
+
+<!-- 21 · FONTES -->
+<section class="page" id="p21">
+  <p class="kick">Fontes</p>
+  <h1>De onde <span class="px">vem</span></h1>
+  <p class="lead">Esta edição junta a palestra de Lydia Hallie, o artigo da Anthropic sobre harnesses e dois guias da RoboNuggets com o que usamos no nosso próprio OS. Os comandos de modo auto, plugins, <code>/goal</code>, <code>/advisor</code>, Claude in Chrome, Firecrawl e Playwright foram conferidos nas páginas oficiais e nas próprias ferramentas em 9 de dezembro de 2026; o resto vem das fontes abaixo. O Claude Code muda rápido: se um comando estiver diferente na sua versão, procure o mais parecido.</p>
+  <div class="src">
+    <div><span>Lydia Hallie (Anthropic), "Rethinking Claude Code Best Practices", AI Engineer, 12/11/2026</span><span>youtube.com/watch?v=vlfCjWuv4es</span></div>
+    <div><span>Lance Martin (Anthropic), "Unhobbling agent harnesses", 08/12/2026: os números da página 3</span><span>claude.dev/blog/unhobbling-agent-harnesses</span></div>
+    <div><span>Barry Zhang e Mahesh Murag (Anthropic), "Don't Build Agents, Build Skills Instead"</span><span>youtube.com/watch?v=CEvIs9y1uog</span></div>
+    <div><span>RoboNuggets: The New Rules of Claude Code, Claude Skills Guide e Agentic OS v2 (framework ARMS)</span><span>skool.com/robonuggets</span></div>
+    <div><span>Anthropic: o modo auto como padrão (o teste dos 14% e 89%)</span><span>claude.com/blog/auto-mode-default-in-claude-code</span></div>
+    <div><span>Claude Code: boas práticas</span><span>code.claude.com/docs/en/best-practices</span></div>
+    <div><span>Claude Code: modos de permissão e bloqueios</span><span>code.claude.com/docs/en/permission-modes</span></div>
+    <div><span>Claude Code: skills e o Skill Creator</span><span>code.claude.com/docs/en/skills</span></div>
+    <div><span>Claude Code: /goal e /advisor</span><span>code.claude.com/docs/en/goal · /advisor</span></div>
+    <div><span>Claude Code: Claude in Chrome</span><span>code.claude.com/docs/en/chrome</span></div>
+    <div><span>Skills da Anthropic, incluindo as de documento</span><span>github.com/anthropics/skills</span></div>
+    <div><span>Diretório de skills ordenado por instalações</span><span>skills.sh</span></div>
+    <div><span>Firecrawl e Playwright para Python</span><span>docs.firecrawl.dev · playwright.dev/python</span></div>
+  </div>
+  <h2>Comandos do Claude Code citados</h2>
+  <div class="cc">
+    <div><span><code>/model</code>, <code>/effort</code></span><span>Modelo e esforço</span></div>
+    <div><code>/doctor prompt-audit</code><span>Auditoria dos arquivos</span></div>
+    <div><span><code>/clear</code>, <code>/compact</code></span><span>Limpar e compactar a conversa</span></div>
+    <div><code>/context</code><span>O que ocupa o contexto</span></div>
+    <div><code>/goal</code><span>Continuar até uma condição</span></div>
+    <div><code>/advisor</code><span>Um modelo mais forte de conselheiro</span></div>
+    <div><code>/plugin</code><span>Instalar skills e plugins</span></div>
+    <div><code>/chrome</code><span>Conexão com o Claude in Chrome</span></div>
+  </div>
+  <div class="foot"><span>Operating System · Patria × Poli AI</span><b>21 / 21</b></div>
 </section>
 
 </body>

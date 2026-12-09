@@ -30,6 +30,8 @@ Antes de escrever, procure se já existe regra parecida. Se existir, melhore a e
 
 ## 3. Mostre e grave
 
+Escreva a regra em linguagem simples, uma vez, com o motivo e quando ela vale. Nada de IMPORTANTE, NUNCA em maiúsculas ou exclamações: os modelos atuais seguem a linha simples e aplicam a regra gritada até onde ela não cabe. O que não pode falhar nunca vira hook ou bloqueio, não ênfase.
+
 Mostre o trecho novo (ou o diff) em até 5 linhas, diga o arquivo e por que ali. Grave depois do ok. Nunca grave números, nomes de negócios em andamento ou dados de pessoas: calibração é sobre jeito de trabalhar.
 
 Se o `AGENTS.md` + `CLAUDE.md` passarem de ~200 linhas somados, avise e sugira o que mover para uma regra ou skill.

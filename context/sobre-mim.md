@@ -1,6 +1,6 @@
 # Sobre mim
 
-<!-- Preenchido pelo /onboarding. Edite à vontade. Este arquivo entra no Git do SEU repositório; não coloque aqui dados de terceiros. -->
+<!-- Preenchido pelo /onboarding. Edite à vontade. Este arquivo entra no Git do seu repositório; não coloque aqui dados de terceiros. -->
 
 - **Nome e cargo:** {{preencher}}
 - **Área e estratégia em que atuo:** {{ex.: private equity, infraestrutura, crédito, real estate, venture}}

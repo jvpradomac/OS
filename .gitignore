@@ -25,6 +25,9 @@ CLAUDE.local.md
 *.eml
 !/guia/**
 
+# ── Páginas baixadas por ferramentas (Firecrawl salva em .firecrawl/) ──
+.firecrawl/
+
 # ── Lixo de sistema ─────────────────────────────────────────
 .DS_Store
 Thumbs.db

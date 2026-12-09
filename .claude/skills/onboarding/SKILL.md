@@ -55,12 +55,17 @@ Com as respostas, crie em `confidencial/` uma pasta por tema que ele citou, cada
 3. Por onde fala com o time e com quem é de fora: Teams, Slack, WhatsApp, e-mail?
 4. Algum desses você não quer, ou não pode, conectar a uma IA?
 
-Para cada sistema, classifique em "Aprovadas", "Sem conexão (eu trago o arquivo)" ou "Proibidas". Explique a ordem de escolha que está no topo do `conexoes.md` (o caminho mais leve primeiro; cada MCP ocupa contexto em toda sessão). Não configure nenhum conector agora; se houver um aprovado, anote como próximo passo.
+Para cada sistema, classifique em "Aprovadas", "Sem conexão (eu trago o arquivo)" ou "Proibidas". Explique em uma frase a ordem de escolha que está no topo do `conexoes.md` (o caminho mais leve primeiro). Não configure nenhum conector agora; se houver um aprovado, anote como próximo passo.
 
-## Bloco 4. Sigilo → `.claude/rules/sigilo.md`, `decisoes/log.md` e git
+Mostre em uma linha cada o kit de `ferramentas.md` (Python com as bibliotecas de escritório, Firecrawl para busca pública, Playwright como navegador local) e diga que `/ferramentas` instala o que ele quiser depois do onboarding. Pergunte se o Firecrawl, que é um serviço externo, precisa de aprovação do TI e anote a resposta em `conexoes.md`.
+
+## Bloco 4. Sigilo e confiança → `.claude/rules/sigilo.md`, `risco.md`, `decisoes/log.md` e git
 
 1. Há alguma regra do fundo para uso de IA, ou algo que nunca deve entrar aqui?
 2. Quer manter um remoto Git para o seu OS? Se sim, só privado.
+3. Mostre os três níveis de `risco.md` e peça dois exemplos do trabalho dele para cada nível, sem nomes de empresas. Grave em "Exemplos do meu trabalho".
+
+Confira também o modo de permissão. Se ele não estiver no modo auto (o verificador que aprova os passos seguros e barra os arriscados), explique em uma frase e mostre como ligar: Shift+Tab no terminal, o seletor de modo no app, ou `"defaultMode": "auto"` dentro de `permissions` em `~/.claude/settings.json` para valer em todas as sessões. Quem decide é ele.
 
 Depois das respostas, faça, mostrando cada comando antes:
 
@@ -81,4 +86,4 @@ Cole os textos em "Exemplos reais" e escreva de 3 a 5 princípios que você obse
 2. Proponha 1 skill sob medida para o uso principal que ele contou no Bloco 2, usando `/criar-skill` como guia. Crie só se ele aceitar.
 3. Commit local da configuração (`git add` dos arquivos alterados, nunca de `confidencial/` ou `saidas/`), mensagem "Configura o OS no onboarding".
 4. Faça uma primeira tarefa real com ele agora, dentro do uso principal do Bloco 2. Se ele não tiver uma na cabeça, peça a próxima coisa que ele faria hoje.
-5. Termine com um resumo de 5 linhas: o que foi configurado, pendências (conectores, modelos de documento) e os comandos desta semana: `/calibrar`, `/revisao-semanal` e a skill nova, se houver.
+5. Termine com um resumo de 5 linhas: o que foi configurado, pendências (conectores, modelos de documento) e os comandos desta semana: `/ferramentas` para instalar o kit, `/calibrar`, `/revisao-semanal` e a skill nova, se houver.

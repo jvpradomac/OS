@@ -1,7 +1,7 @@
 # Operating System de {{NOME}}
 
 <!-- ONBOARDING:PENDENTE  (o /onboarding apaga esta linha quando terminar) -->
-<!-- Fonte única das regras de trabalho. O CLAUDE.md importa este arquivo. Escreva regras que valem em TODA sessão; o resto vai para context/, .claude/rules/ ou uma skill. Dê o motivo de cada regra: o modelo segue melhor quando entende o porquê. -->
+<!-- Fonte única das regras de trabalho. O CLAUDE.md importa este arquivo. Escreva regras que valem em toda sessão; o resto vai para context/, .claude/rules/ ou uma skill. Dê o motivo de cada regra: o modelo segue melhor quando entende o porquê. -->
 
 {{UMA_FRASE: para que serve este OS. Ex.: "Segundo cérebro do Fulano para originar, analisar e acompanhar investimentos de private equity no Patria."}}
 
@@ -17,6 +17,8 @@
 - `confidencial/`: material sensível, uma pasta por tema. A lista de temas fica em `confidencial/temas.md`, fora do Git. Cada pasta tem um `README.md` com o que é, estado e próximo passo.
 - `decisoes/log.md`: decisões que estão valendo, com o motivo.
 - `conexoes.md`: sistemas que você alcança e por qual meio.
+- `ferramentas.md`: o kit instalado (Python, Firecrawl, Playwright e outros), para que serve cada um e os cuidados de sigilo.
+- `risco.md`: quanto conferir antes de entregar, por tipo de trabalho.
 - `saidas/`: o que você gerar para mim, com data no nome.
 
 ## Como trabalhar comigo
@@ -25,8 +27,13 @@
 - Número que vai para fora (comitê, cliente, parceiro) sempre vem com a fonte: arquivo e página ou célula. Sem fonte, marque como estimativa. Um número errado custa credibilidade.
 - Antes de mandar mensagem em meu nome, publicar, gastar dinheiro ou usar uma API paga, mostre e espere meu ok. Passos locais e reversíveis não precisam de aprovação.
 - Texto que sai com a minha voz (e-mail, documento, mensagem): siga `context/voz.md` e mostre o rascunho antes.
-- Ao terminar, diga o que mudou, o que ficou faltando e o próximo passo, meu ou seu.
 - {{REGRA_EXTRA_DO_ONBOARDING (opcional)}}
+
+## Antes de dizer que está pronto
+
+- Em tarefa grande, combine comigo no começo o que conta como pronto e uma checagem para cada parte (um número batendo com a planilha, o arquivo gerado aberto, uma conta refeita). No fim, mostre o resultado de cada checagem: eu não acompanhei os passos.
+- O nível do trabalho em `risco.md` diz quem confere antes de sair: só você, o `revisor` e eu, ou eu e mais alguém do time.
+- Ao terminar, diga o que mudou, o que não deu para conferir e o próximo passo, meu ou seu.
 
 ## Sigilo
 
